@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c97f494b-b52d-4d23-82a0-d0f26a6c3500" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2utcGAZ2h7fspqL4XUqgxSORgHE" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.BangDieuKhienKhachHang.executor": "Run",
+    "Application.BangDieuKhienManager.executor": "Run",
+    "Application.KhungDangNhap (1).executor": "Run",
+    "Application.KhungDangNhap (2).executor": "Run",
+    "Application.KhungDangNhap (3).executor": "Run",
+    "Application.KhungDangNhap.executor": "Run",
+    "Application.LoginFrame.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/TUF/Downloads/TDMTV2"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.KhungDangNhap">
+    <configuration name="BangDieuKhienKhachHang" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hotel.view.BangDieuKhienKhachHang" />
+      <module name="hotel-booking" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hotel.view.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BangDieuKhienManager" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hotel.view.BangDieuKhienManager" />
+      <module name="hotel-booking" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hotel.view.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="KhungDangNhap (2)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hotel.view.KhungDangNhap" />
+      <module name="hotel-booking" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hotel.view.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="KhungDangNhap (3)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hotel.view.KhungDangNhap" />
+      <module name="hotel-booking" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hotel.view.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="KhungDangNhap" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hotel.view.KhungDangNhap" />
+      <module name="hotel-booking" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hotel.view.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.KhungDangNhap" />
+        <item itemvalue="Application.BangDieuKhienManager" />
+        <item itemvalue="Application.BangDieuKhienKhachHang" />
+        <item itemvalue="Application.KhungDangNhap (3)" />
+        <item itemvalue="Application.KhungDangNhap (2)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c97f494b-b52d-4d23-82a0-d0f26a6c3500" name="Changes" comment="" />
+      <created>1743071212840</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743071212840</updated>
+    </task>
+    <servers />
+  </component>
+</project>

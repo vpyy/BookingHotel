@@ -1,0 +1,22 @@
+
+server:
+    port: 8080
+    servlet:
+        context-path: /hotel
+
+spring:
+    datasource:
+        url: "jdbc:mysql://localhost:3306/bookinghotel"
+        username: root
+        password:
+        driver-class-name: com.mysql.cj.jdbc.Driver
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true
+jwt:
+    signerKey: "qi5DSpqIVTJ3I7FMe7Bg0n5RxwiDTTv6QRnxG3kRj2ifWX8afGXt3fKiRzAoejmU"
+
+
+upload:
+    path: uploads

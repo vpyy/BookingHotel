@@ -28,4 +28,29 @@ public class BookingRequest {
     String bookingConfirmationCode;
     UserDTO user;
     RoomDTO room;
+
+    // Thêm getter methods thủ công
+    public LocalDate getCheckInDate() {
+        return checkInDate;
+    }
+
+    public LocalDate getCheckOutDate() {
+        return checkOutDate;
+    }
+
+    public int getNumOfAdults() {
+        return numOfAdults;
+    }
+
+    public int getNumOfChildren() {
+        return numOfChildren;
+    }
+
+    public UserDTO getUser() {
+        return user;
+    }
+
+    public RoomDTO getRoom() {
+        return room;
+    }
 }

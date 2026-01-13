@@ -24,4 +24,25 @@ public class RoomCreateRequest {
     MultipartFile roomPhotoUrl;
     String roomDescription;
 
+    // Thêm getter methods thủ công
+    public long getId() {
+        return id;
+    }
+
+    public MultipartFile getRoomPhotoUrl() {
+        return roomPhotoUrl;
+    }
+
+    public String getRoomType() {
+        return roomType;
+    }
+
+    public BigDecimal getRoomPrice() {
+        return roomPrice;
+    }
+
+    public String getRoomDescription() {
+        return roomDescription;
+    }
+
 }

@@ -16,4 +16,21 @@ public class RoomUpdateRequest {
     BigDecimal roomPrice;
     MultipartFile roomPhotoUrl;
     String roomDescription;
+
+    // Thêm getter methods thủ công
+    public MultipartFile getRoomPhotoUrl() {
+        return roomPhotoUrl;
+    }
+
+    public String getRoomType() {
+        return roomType;
+    }
+
+    public BigDecimal getRoomPrice() {
+        return roomPrice;
+    }
+
+    public String getRoomDescription() {
+        return roomDescription;
+    }
 }

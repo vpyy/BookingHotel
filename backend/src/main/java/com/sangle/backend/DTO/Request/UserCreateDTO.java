@@ -20,6 +20,23 @@ public class UserCreateDTO {
     String password;
     String phoneNumber;
 
+    // Thêm getter methods thủ công
+    public String getEmail() {
+        return email;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getPhoneNumber() {
+        return phoneNumber;
+    }
+
 
 
 

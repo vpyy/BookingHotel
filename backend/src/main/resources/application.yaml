@@ -14,6 +14,10 @@ spring:
         hibernate:
             ddl-auto: update
         show-sql: true
+        database-platform: org.hibernate.dialect.MySQLDialect
+        properties:
+            hibernate:
+                dialect: org.hibernate.dialect.MySQLDialect
 jwt:
     signerKey: "qi5DSpqIVTJ3I7FMe7Bg0n5RxwiDTTv6QRnxG3kRj2ifWX8afGXt3fKiRzAoejmU"
 

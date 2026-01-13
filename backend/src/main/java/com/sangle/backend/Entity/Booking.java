@@ -33,9 +33,40 @@ public class Booking {
     @JoinColumn(name = "room_id")
     Room room;
 
+    // Thêm setter methods thủ công
+    public void setUser(User user) {
+        this.user = user;
+    }
+
+    public void setRoom(Room room) {
+        this.room = room;
+    }
+
+    public void setBookingConfirmationCode(String bookingConfirmationCode) {
+        this.bookingConfirmationCode = bookingConfirmationCode;
+    }
+
+    public void setCheckInDate(LocalDate checkInDate) {
+        this.checkInDate = checkInDate;
+    }
+
+    public void setCheckOutDate(LocalDate checkOutDate) {
+        this.checkOutDate = checkOutDate;
+    }
+
+    public void setNumOfAdults(int numOfAdults) {
+        this.numOfAdults = numOfAdults;
+        caculatetotalNumberOfGuest();
+    }
+
+    public void setNumOfChildren(int numOfChildren) {
+        this.numOfChildren = numOfChildren;
+        caculatetotalNumberOfGuest();
+    }
+
     public void caculatetotalNumberOfGuest()
     {
-        this.totalNumOfGuest=this.numOfChildren+this.totalNumOfGuest;
+        this.totalNumOfGuest=this.numOfChildren+this.numOfAdults;
     }
 
     public void setnumOfChildren(int numOfChildren)

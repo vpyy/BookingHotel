@@ -21,6 +21,32 @@ public class ApiResponse<T> {
 
     public T result;
 
+    // Thêm setter methods thủ công
+    public void setCode(int code) {
+        this.code = code;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+
+    public void setResult(T result) {
+        this.result = result;
+    }
+
+    // Thêm getter methods thủ công
+    public int getCode() {
+        return code;
+    }
+
+    public String getMessage() {
+        return message;
+    }
+
+    public T getResult() {
+        return result;
+    }
+
     // Helper methods để thay thế builder pattern
     public static <T> ApiResponse<T> success(T result) {
         ApiResponse<T> response = new ApiResponse<>();
